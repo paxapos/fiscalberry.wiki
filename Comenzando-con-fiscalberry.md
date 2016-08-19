@@ -1,6 +1,6 @@
 para aprender a instalarlo, deberás leer la pagina principal del proyecto, aqui mostraré basicamente como funciona una vez instalado y teniendo todo listo:
 
-Hay un ejemplo de uso en la carpeta _js_browser_client_, allí también encontrarás la librería_ fiscalberry.js_ que te ayudará a imprimir en cualquier browser mediante javascript.
+Hay un ejemplo de uso en la carpeta _js_browser_client_, allí también encontrarás la librería _fiscalberry.js_ que te ayudará a imprimir en cualquier browser mediante javascript.
 
 # Lado del Servidor
 
