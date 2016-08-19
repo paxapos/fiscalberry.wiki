@@ -8,6 +8,8 @@ Hay un ejemplo de uso en la carpeta _js_browser_client_, allí también encontra
 ```bash
 python server.py
 ```
+Supongamos que el servidor tiene como IP el número 200.0.0.1
+
 
 # Lado del Cliente 
 Se puede realizar con cualquier lenguaje de programación dado que los websockets son ampliamente soportados, pero, aquí voy a realizar una prueba usando javascript, imaginando que estoy imprimiendo desde un browser:
