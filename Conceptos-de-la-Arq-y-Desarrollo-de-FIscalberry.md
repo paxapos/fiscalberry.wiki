@@ -13,45 +13,50 @@ En el caso de una impresora fiscal, no hay mucho diseño que se pueda retocar, d
 **config.ini**: Es el archivo de configuracion, básicamente tiene el dato donde se le deberá indicar el nombre de la impresora como nombre de sección, y luego definir que Comando y Driver se va a utilizar. 
 Ademas se le podrá pasar parametros determinados por el constructor del Driver (__init__)
 Por ejemplo, si se usa el driver FileDriver, hay que agregar, como configuracion de esa impresora un "path", tal como es requerido en el __init__ de la clase FileDriver.
-'''ini
-[impresora1]
+
+`[impresora1]
 marca = EscP
 driver = File
-path = /tmp/archivo_salida.txt
-'''
+path = /tmp/archivo_salida.txt`
+
 
 Mientras que para usar el driver ReceiptDirectJetDriver hay que pasarle el host obligatoriamente, y, opcionalmente port,timeout y codepage.
-'''ini
+`
 [impresora2]
 marca = EscP
 driver = ReceiptDirectJet
 host = 192.168.1.100
-'''
+`
 o
-'''ini
+`
 [impresora2]
 marca = EscP
 driver = ReceiptDirectJet
 host = 192.168.1.100
 port = 9012
 codepage=cp866
-'''
+`
 
 **server.py**: este archivo es el encargado de instanciar un servidor de websockets (usando tornado), se conecta con las impresoras configuradas en el archivo config.ini
 
 en el archivo config.ini se puede modificar el puerto de escucha del servidor que, por defecto, usa el puerto 12000
 
-`[SERVIDOR]`
-`puerto = 12000`
-
+`
+[SERVIDOR]
+puerto = 12000
+`
 
 
 **fiscalberry-server-rc**:  Este hace que el server.py se convierta en un servicio de linux para ejecutar en background. Antes de instalarlo es necesario modificarle la linea donde se especifica el path en donde esta instalado el proyecto: _DIR=/insertPATHHERE_ deberá ingresar el path correcto ( en el ultimo "/") EJ: _DIR=/home/USER/fiscalberry_
 
 Ejemplo de instalación como servicio en Ubuntu:
-`sudo cp fiscalberry-server-rc  /etc/init.d/`
-`update-rc.d fiscalberry-server-rc defaults`
+`
+sudo cp fiscalberry-server-rc  /etc/init.d/
+update-rc.d fiscalberry-server-rc defaults
+`
+
 listo, ya lo podemos detener o inistar usando
+
 `sudo service fiscalberry-server-rc stop`
 `sudo service fiscalberry-server-rc start`
 `sudo service fiscalberry-server-rc restart`
