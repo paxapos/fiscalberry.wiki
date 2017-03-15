@@ -10,17 +10,5 @@ Aca irian los comandos generales
 
 * 'getAvaliablePrinters' --> Se muestran las impresoras configuradas en el config.ini
 
-* 'printTicket'
-
-* 'openDrawer'
-
-* 'dailyClose'
-
-* 'setHeader' 
-
-* 'setTrailer'
-
-* 'getLastNumber'
-
 * 'configure'
 
