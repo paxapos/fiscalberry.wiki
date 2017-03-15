@@ -1,14 +1,26 @@
 Aca irian los comandos generales
 
-* 'powerOff'
+* 'powerOff' --> Apaga la maquina
 
-* 'osReboot'
+* 'osReboot' --> Reinicia la maquina
 
-* 'getStatus'
+* 'getStatus' --> Devuelve configuracion actual del server
 
-* 'restart'
+* 'restart' --> Reinicia fiscalberry
 
-* 'getAvaliablePrinters'
+* 'getAvaliablePrinters' --> Se muestran las impresoras configuradas en el config.ini
+
+* 'printTicket'
+
+* 'openDrawer'
+
+* 'dailyClose'
+
+* 'setHeader' 
+
+* 'setTrailer'
+
+* 'getLastNumber'
 
 * 'configure'
 
