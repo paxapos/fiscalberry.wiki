@@ -2,4 +2,13 @@ Actualmente la impresion de comandas esta bastante definida para ser utilizada e
 
 
 # Listado de Comandos
-[TODO]
+
+* 'printRemito' --> 
+
+* 'printComanda' --> 
+
+* 'printTexto' -->
+
+* 'setHeader' --> 
+
+* 'setTrailer' --> 
