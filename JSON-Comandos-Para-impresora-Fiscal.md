@@ -1,1 +1,15 @@
-[TODO] 7 comandos
+Aca irian los comandos fiscales
+
+* 'dailyClose' --> 
+
+* 'setHeader' --> 
+
+* 'setTrailer' -->
+
+* 'openDrawer' --> 
+
+* 'getlastNumber' --> 
+
+* 'cancelDocument' --> 
+
+* 'printTicket' --> 
