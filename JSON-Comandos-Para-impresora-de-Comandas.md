@@ -3,12 +3,17 @@ Actualmente la impresion de comandas esta bastante definida para ser utilizada e
 
 # Listado de Comandos
 
-* 'printRemito' --> 
+* 'printRemito' --> Imprime un Remito, comando de accion valido solo para Comandos de Receipt, la funcion acepta 
+                    un **kwargs que es una lista de diccionarios.
 
-* 'printComanda' --> 
+* 'printComanda' --> Imprime una Comanda, comando de accion valido solo para Comandos de Receipt, los parametros 
+                     aceptados son, comanda, setHeader que por defecto = None y setTrailer que por defecto es = 
+                     None.
 
-* 'printTexto' -->
+* 'printTexto' --> Imprime texto libre, que ha de ser pasado mediante el parametro 'texto'
 
-* 'setHeader' --> 
+* 'setHeader' --> Setea el encabezado del ticket
+                  Se le debe pasar una Lista con los renglones a colocar donde cada item es un renglon []
 
-* 'setTrailer' --> 
+* 'setTrailer' --> Setea el pie de pagina
+                   Se le debe pasar una Lista con los renglones a colocar donde cada item es un renglon []
