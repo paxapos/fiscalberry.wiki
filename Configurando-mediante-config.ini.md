@@ -44,3 +44,28 @@ codepage=cp866
 [SERVIDOR]  
 puerto = 12000
 ```
+
+
+## Drivers disponibles y cómo se configuran?
+
+
+## Driver _ReceiptDirectJet_
+Sirve para impresoras que funcionan en RED, que tienen conexion ethernet.
+
+Variables de configuracion en el config.ini para impresoras con el driver ReceiptDirectJet:
+
+**host** *REQUERIDO Numero Ip o hostname de la impresora receipt (comandera)
+**port** default 9100, puerto donde escucha la impresora
+**timeout** default 10 segundos por defecto
+**codepage** default cp858
+
+
+Ej:
+```ini
+[impresora Direct Ject Comandera]  
+host = 192.168.1.250
+```
+
+
+## Driver _Dummy_
+Es un driver que sirve para testing, cuando no tengo la impresora, puedo usarl el Dummy para no obtener salida alguna.
