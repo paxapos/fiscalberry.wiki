@@ -1,25 +1,40 @@
-Aca irian los comandos fiscales
+# **Listado de comandos fiscales**
+***
 
-* 'dailyClose'
+# dailyClose
+
 Realiza el cierre X o Z. Acepta como parámetro el tipo de cierre (X o Z) y si no se le pasa parámetro realiza el cierre X. Devuelve un JSON con el número de comprobante y los montos (monto neto, IVA del neto, nota de crédito neto e IVA de la nota de crédito).
-JSON que se envía al servidor desde el cliente según el tipo de cierre:
-{
-  "dailyClose": "Z"
-}
 
-{
-  "dailyClose": "X"
-}
+`//JSON que se envía al servidor desde el cliente según el tipo de cierre:`
 
-JSON que recibe el cliente como respuesta:
+``{``
 
-{\n
-   "zeta_numero" = número de comprobante para el zeta.\n
-   "monto_ventas_doc_fiscal" = el importe total de las ventas.
-   "monto_iva_doc_fiscal" = el IVA del total de ventas.
-   "monto_credito_nc" = el importe total de las notas de crédito.
-   "monto_iva_nc" = el IVA del total de las notas de crédito.
-}
+  ``"dailyClose": "Z"``
+
+``}``
+
+``{``
+
+  ``"dailyClose": "X"``
+
+``}``
+
+`//JSON que recibe el cliente como respuesta:`
+
+`{`
+   `"zeta_numero" = número de comprobante para el zeta.  `
+
+   `"monto_ventas_doc_fiscal" = el importe total de las ventas.`
+
+   `"monto_iva_doc_fiscal" = el IVA del total de ventas.`
+
+   `"monto_credito_nc" = el importe total de las notas de crédito.`
+
+   `"monto_iva_nc" = el IVA del total de las notas de crédito.`
+
+`}`
+***
+
 
 
 * 'setHeader' --> 
