@@ -1,7 +1,7 @@
 Aca irian los comandos fiscales
 
 * 'dailyClose'
-realiza un cierre diario X o Z
+Realiza el cierre X o Z, si no se le envía el tipo de cierre como parámetro por defecto realiza un X.
 
 
 * 'setHeader' --> 
