@@ -1,4 +1,5 @@
-**config.ini**: Es el archivo de configuracion, básicamente tiene el dato donde se le deberá indicar el nombre de la impresora como nombre de sección, y luego definir que Comando y Driver se va a utilizar. 
+**config.ini**: Es el archivo de configuracion, básicamente tiene el dato donde se le deberá indicar el nombre de la impresora como nombre de sección, y luego definir que Comando y Driver se va a utilizar.
+El nombre de la impresora va a ser el nombre que busque el servidor cuando reciba el JSON desde el cliente.
 
 ```ini
 [impresora_fiscal]  
