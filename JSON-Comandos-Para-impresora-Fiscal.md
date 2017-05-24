@@ -13,8 +13,8 @@ JSON que se envía al servidor desde el cliente según el tipo de cierre:
 
 JSON que recibe el cliente como respuesta:
 
-{
-   "zeta_numero" = número de comprobante para el zeta.
+{\n
+   "zeta_numero" = número de comprobante para el zeta.\n
    "monto_ventas_doc_fiscal" = el importe total de las ventas.
    "monto_iva_doc_fiscal" = el IVA del total de ventas.
    "monto_credito_nc" = el importe total de las notas de crédito.
