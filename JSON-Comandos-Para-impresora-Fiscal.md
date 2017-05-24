@@ -1,7 +1,7 @@
 Aca irian los comandos fiscales
 
 * 'dailyClose'
-Realiza el cierre X o Z, si no se le envía el tipo de cierre como parámetro por defecto realiza un X.
+Realiza el cierre X o Z. Acepta como parámetro el tipo de cierre (X o Z) y si no se le pasa parámetro realiza el cierre X. Devuelve un JSON con el número de comprobante y los montos (monto neto, IVA del neto, nota de crédito neto e IVA de la nota de crédito).
 
 
 * 'setHeader' --> 
