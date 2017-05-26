@@ -23,61 +23,61 @@ Realiza el cierre fiscal. Acepta como parámetro el tipo de cierre (X o Z) y si 
 
 {
 
-  RESERVADO_SIEMPRE_CERO:"0"
+  RESERVADO_SIEMPRE_CERO:"0" (Integer)
 
-  cant_doc_fiscales:"0"
+  cant_doc_fiscales:"0" (Integer)
 
-  cant_doc_fiscales_a_emitidos:"0"
+  cant_doc_fiscales_a_emitidos:"0" (Integer)
 
-  cant_doc_fiscales_bc_emitidos:"0"
+  cant_doc_fiscales_bc_emitidos:"0" (Integer)
 
-  cant_doc_fiscales_cancelados:"0"
+  cant_doc_fiscales_cancelados:"0" (Integer)
 
-  cant_doc_nofiscales:"1"
+  cant_doc_nofiscales:"1" (Integer)
 
-  cant_doc_nofiscales_homologados:"0"
+  cant_doc_nofiscales_homologados:"0" (Integer)
 
-  cant_nc_a_fiscales_a_emitidos:"0"
+  cant_nc_a_fiscales_a_emitidos:"0" (Integer)
 
-  cant_nc_bc_emitidos:"0"
+  cant_nc_bc_emitidos:"0" (Integer)
 
-  cant_nc_canceladas:"0"
+  cant_nc_canceladas:"0" (Integer)
 
-  monto_credito_nc:"0.00"
+  monto_credito_nc:"0.00" (Float)
 
-  monto_imp_internos:"0.00"
+  monto_imp_internos:"0.00" (Float)
 
-  monto_imp_internos_nc:"0.00"
+  monto_imp_internos_nc:"0.00" (Float)
 
-  monto_iva_doc_fiscal:"0.00"
+  monto_iva_doc_fiscal:"0.00" (Float)
 
-  monto_iva_nc:"0.00"
+  monto_iva_nc:"0.00" (Float)
 
-  monto_iva_no_inscripto:"0.00"
+  monto_iva_no_inscripto:"0.00" (Float)
 
-  monto_iva_no_inscripto_nc:"0.00"
+  monto_iva_no_inscripto_nc:"0.00" (Float)
 
-  monto_percepciones:"0.00"
+  monto_percepciones:"0.00" (Float)
 
-  monto_percepciones_nc:"0.00"
+  monto_percepciones_nc:"0.00" (Float)
 
-  monto_ventas_doc_fiscal:"0.00"
+  monto_ventas_doc_fiscal:"0.00"(Float)
 
-  status_fiscal:"0600"
+  status_fiscal:"0600" (Hexadecimal)
 
-  status_impresora:"C080"
+  status_impresora:"C080" (Hexadecimal)
 
-  ultima_nc_a:"30"
+  ultima_nc_a:"30" (Integer)
 
-  ultima_nc_b:"327"
+  ultima_nc_b:"327" (Integer)
 
-  ultimo_doc_a:"2262"
+  ultimo_doc_a:"2262" (Integer)
 
-  ultimo_doc_b:"66733"
+  ultimo_doc_b:"66733" (Integer)
 
-  ultimo_remito:"0"
+  ultimo_remito:"0" (Integer)
 
-  zeta_numero:"1"
+  zeta_numero:"1" (Integer)
 
 }
 ***
