@@ -24,9 +24,7 @@ Realiza el cierre fiscal. Acepta como parámetro el tipo de cierre (X o Z) y si 
 {
 
   RESERVADO_SIEMPRE_CERO:"0" (Integer)
-
   cant_doc_fiscales:"0" (Integer)
-
   cant_doc_fiscales_a_emitidos:"0" (Integer)
 
   cant_doc_fiscales_bc_emitidos:"0" (Integer)
