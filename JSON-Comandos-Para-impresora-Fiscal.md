@@ -21,21 +21,66 @@ Realiza el cierre fiscal. Acepta como parámetro el tipo de cierre (X o Z) y si 
 
 `//JSON que recibe el cliente como respuesta:`
 
-`{`
-   `"zeta_numero" = número de comprobante para el zeta.  `
+{
 
-   `"monto_ventas_doc_fiscal" = el importe total de las ventas.`
+  RESERVADO_SIEMPRE_CERO:"0"
 
-   `"monto_iva_doc_fiscal" = el IVA del total de ventas.`
+  cant_doc_fiscales:"0"
 
-   `"monto_credito_nc" = el importe total de las notas de crédito.`
+  cant_doc_fiscales_a_emitidos:"0"
 
-   `"monto_iva_nc" = el IVA del total de las notas de crédito.`
+  cant_doc_fiscales_bc_emitidos:"0"
 
-`}`
+  cant_doc_fiscales_cancelados:"0"
+
+  cant_doc_nofiscales:"1"
+
+  cant_doc_nofiscales_homologados:"0"
+
+  cant_nc_a_fiscales_a_emitidos:"0"
+
+  cant_nc_bc_emitidos:"0"
+
+  cant_nc_canceladas:"0"
+
+  monto_credito_nc:"0.00"
+
+  monto_imp_internos:"0.00"
+
+  monto_imp_internos_nc:"0.00"
+
+  monto_iva_doc_fiscal:"0.00"
+
+  monto_iva_nc:"0.00"
+
+  monto_iva_no_inscripto:"0.00"
+
+  monto_iva_no_inscripto_nc:"0.00"
+
+  monto_percepciones:"0.00"
+
+  monto_percepciones_nc:"0.00"
+
+  monto_ventas_doc_fiscal:"0.00"
+
+  status_fiscal:"0600"
+
+  status_impresora:"C080"
+
+  ultima_nc_a:"30"
+
+  ultima_nc_b:"327"
+
+  ultimo_doc_a:"2262"
+
+  ultimo_doc_b:"66733"
+
+  ultimo_remito:"0"
+
+  zeta_numero:"1"
+
+}
 ***
-
-
 
 * 'setHeader' --> 
 Setea el encabezado del ticket
