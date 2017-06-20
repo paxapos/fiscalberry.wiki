@@ -96,11 +96,11 @@ tipo: Json
 }
 
 
-// ejemplo Nota de Crédito "A"
+// ejemplo Nota de Crédito "B"
 {
 "encabezado": {
 			        "tipo_cbte": "NCB", // tipo tiquet VARIABLE ESTATICA *obligatorio		        
-				"referencia": 000100012 // numero de comprobante impreso
+				"referencia": "000100012" // numero de comprobante impreso
 			    }
 }
                 
@@ -246,7 +246,8 @@ tipo: list
 			json = {
 				"printTicket": {
 					"encabezado": {
-						"tipo_cbte": "NCB"
+						"tipo_cbte": "NCB",
+						"referencia": "001000000025"
 					},
 					"items": [{
 						"alic_iva": 21.0,
