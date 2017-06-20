@@ -67,6 +67,210 @@ Se le debe pasar una Lista con los renglones a colocar donde cada item es un ren
 
 * 'cancelDocument' --> Se cancela documento en curso, no parametros
 
-* 'printTicket' --> Imprime el ticket, se le deben pasar parametros como, el encabezado, items, pagos que son 
+
+## JSON Accion: **printTicket**
+
+Imprime el ticket, se le deben pasar parametros como, el encabezado, items, pagos que son 
                     listas [], addAdditional, setHeader, setTrailer. Devuelve lo que _cerrarComprobante() a su 
-                    vez devolvio.
+                    vez devolvió.
+
+
+Protocolo para formar un JSON con el objetivo de imprimir un ticket.
+Se compone de 3 distintas partes:
+* Encabezado
+* Ítems
+* Pagos (opcional)
+
+Al imprimir un ticket el servidor enviará 3 comandos previos que pueden resultar en un mensaje de warning: "comando no es valido para el estado de la impresora fiscal ".
+Esto no es un error, sino que antes de imprimir un tiquet envia:
+* CANCELAR CUALQUIER TIQUET ABIERTO
+* CANCELAR COMPROBANTE NO FISCAL
+* CANCELAR NOTA ED CREDITO O DEBITO
+Es una comprobación útil que ahorrará dolores de cabeza y posibilidades de bloquear la impresora fiscal.
+
+#### Encabezado (Obligatorio)
+tipo: Json
+
+```javascript
+{
+"encabezado": {
+			        "tipo_cbte": "FA", // tipo tiquet VARIABLE ESTATICA *obligatorio
+			        "nro_doc": "20267565393", // identificacion cliente
+			        "domicilio_cliente": "Rua 76 km 34.5 Alagoas", // domicilio
+			        "tipo_doc": "DNI", // tipo documento VARIABLE ESTATICA (mas abajo se detallan)
+			        "nombre_cliente": "Joao Da Silva", // nombre cliente
+			        "tipo_responsable": "RESPONSABLE_INSCRIPTO" // VARIABLE ESTATICA
+			    }
+}
+
+
+// ejemplo Nota de Crédito "A"
+{
+"encabezado": {
+			        "tipo_cbte": "NCB", // tipo tiquet VARIABLE ESTATICA *obligatorio		        
+				"referencia": 000100012 // numero de comprobante impreso
+			    }
+}
+                
+```
+
+
+##### Variables Estáticas Para Encabezado
+
+	tipo_cbte
+	        "T"  # tiques
+	        "FA", 
+	        "FB", 
+	        "NDA", 
+	        "NCA", 
+	        "NDB", 
+	        "NCB", 
+	        "FC", 
+	        "NDC", 
+	        "NDC",
+
+
+	        
+	tipo_responsable
+	        "RESPONSABLE_INSCRIPTO"
+	        "RESPONSABLE_NO_INSCRIPTO"
+	        "NO_RESPONSABLE"
+	        "EXENTO"
+	        "CONSUMIDOR_FINAL"
+	        "RESPONSABLE_MONOTRIBUTO"
+	        "NO_CATEGORIZADO"
+	        "PEQUENIO_CONTRIBUYENTE_EVENTUAL"
+	        "MONOTRIBUTISTA_SOCIAL"
+	        "PEQUENIO_CONTRIBUYENTE_EVENTUAL_SOCIAL"
+	                        
+
+	tipo_doc
+	        "DNI"
+	        "CUIT"
+	        "LIBRETA_ENROLAMIENTO"
+	        "LIBRETA_CIVICA"
+	        "CEDULA"
+	        "PASAPORTE"
+	        "SIN_CALIFICADOR"
+
+
+
+
+#### Ítems (Obligatorio)
+tipo: list
+
+```javascript
+{
+ "items": [
+    {
+        "alic_iva": 21.0, // * Obligatorio
+        "importe": 0.01, // * Obligatorio
+        "ds": "Descripcion Producto", // * Obligatorio
+        "qty": 1.0 // * Obligatorio
+    },
+    {
+        "alic_iva": 21.0,
+        "importe": 0.22,
+        "ds": "COCA COLA",
+        "qty": 2.0
+    }
+]
+}               
+                
+```
+__Todos los campos del ítem son obligatorios__
+
+
+
+#### Pagos (Opcional)
+tipo: list
+```
+{
+"pagos": [
+        {
+        "ds": "efectivo", // * Obligatorio
+        "importe": 1.0    // * Obligatorio
+        }
+    ]
+}
+```
+
+#### Ejemplo completo de "printTicket"
+
+```
+		json = {		
+			"printTicket": {
+				"encabezado": {
+			        "tipo_cbte": "FA",
+			        "nro_doc": "20267565393",
+			        "domicilio_cliente": "Rua 76 km 34.5 Alagoas",
+			        "tipo_doc": "DNI",
+			        "nombre_cliente": "Joao Da Silva",
+			        "tipo_responsable": "RESPONSABLE_INSCRIPTO"
+			    },
+			    "items": [
+			        {
+			            "alic_iva": 21.0,
+			            "importe": 0.01,
+			            "ds": "PIPI",
+			            "qty": 1.0
+			        },
+			        {
+			            "alic_iva": 21.0,
+			            "importe": 0.22,
+			            "ds": "COCA",
+			            "qty": 2.0
+			        }
+			    ],
+			    "pagos": [
+			        {
+			            "ds": "efectivo",
+			            "importe": 1.0
+			        }
+			    ]
+				}
+			}
+
+		json = {
+				"printTicket": {
+					"encabezado": {
+						"tipo_cbte": "T"
+					},
+					"items": [{
+						"alic_iva": 21.0,
+						"importe": 0.01,
+						"ds": "PEPSI",
+						"qty": 1.0
+					}, {
+						"alic_iva": 21.0,
+						"importe": 0.12,
+						"ds": "COCA",
+						"qty": 2.0
+					}]
+				}
+			}
+
+			// ejemplo de Nota de Credito
+			json = {
+				"printTicket": {
+					"encabezado": {
+						"tipo_cbte": "NCB"
+					},
+					"items": [{
+						"alic_iva": 21.0,
+						"importe": 0.01,
+						"ds": "PEPSI",
+						"qty": 1.0
+					}, {
+						"alic_iva": 21.0,
+						"importe": 0.12,
+						"ds": "COCA",
+						"qty": 2.0
+					}]
+				}
+			}
+```
+
+
+
+
