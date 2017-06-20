@@ -1,25 +1,30 @@
 # **Listado de comandos fiscales**
 ***
 
-# dailyClose
+## dailyClose
 
 Realiza el cierre fiscal. Acepta como parámetro el tipo de cierre (X o Z) y si no se le pasa parámetro realiza el cierre X.
 
+### Parametros del comando
+Tipo CHAR que puede ser "X" o "Z" dependiendo lo que se quiera imprimir
+
+### Ejemplo:
 `//JSON que se envía al servidor desde el cliente según el tipo de cierre:`
+```js
+// imprime un Zeta
+{
+  "dailyClose": "Z"
+}
+Imprime un cierre tipo X
+{
+  "dailyClose": "X"
+}
+```
+### Respuesta
+Recibe un JSON con toda la informacion que viene de la fiscal.
 
-``{``
-
-  ``"dailyClose": "Z"``
-
-``}``
-
-``{``
-
-  ``"dailyClose": "X"``
-
-``}``
-
-`//JSON que recibe el cliente como respuesta:`
+```js
+//JSON que recibe el cliente como respuesta:
 
 **{**  
   _**RESERVADO_SIEMPRE_CERO**_: "0" (Integer)  
@@ -52,20 +57,7 @@ Realiza el cierre fiscal. Acepta como parámetro el tipo de cierre (X o Z) y si 
   _**zeta_numero**_: "1" (Integer)  
 **}**  
 ***
-
-* 'setHeader' --> 
-Setea el encabezado del ticket
-Se le debe pasar una Lista con los renglones a colocar donde cada item es un renglon []
-
-* 'setTrailer' -->
-Setea el pie de pagina
-Se le debe pasar una Lista con los renglones a colocar donde cada item es un renglon []
-
-* 'openDrawer' --> Abre caja registradora, no parametros
-
-* 'getlastNumber' --> Devuelve el último número de comprobante
-
-* 'cancelDocument' --> Se cancela documento en curso, no parametros
+```
 
 
 ## JSON Accion: **printTicket**
@@ -273,4 +265,18 @@ tipo: list
 
 
 
+
+## 'setHeader' --> 
+Setea el encabezado del ticket
+Se le debe pasar una Lista con los renglones a colocar donde cada item es un renglon []
+
+## 'setTrailer' -->
+Setea el pie de pagina
+Se le debe pasar una Lista con los renglones a colocar donde cada item es un renglon []
+
+## 'openDrawer' --> Abre caja registradora, no parametros
+
+## 'getlastNumber' --> Devuelve el último número de comprobante
+
+## 'cancelDocument' --> Se cancela documento en curso, no parametros
 
