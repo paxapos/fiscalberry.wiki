@@ -10,7 +10,7 @@ Tipo CHAR que puede ser "X" o "Z" dependiendo lo que se quiera imprimir
 
 ### Ejemplo:
 `//JSON que se envía al servidor desde el cliente según el tipo de cierre:`
-```js
+```json
 // imprime un Zeta
 {
   "dailyClose": "Z"
