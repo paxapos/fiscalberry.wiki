@@ -1,6 +1,6 @@
 1r paso: descargamos fiscalberry en el lugar que deseemos, lo bajamos de aqui: https://github.com/paxapos/fiscalberry/archive/master.zip
 
-2r paso: editamos config.ini.install a config.ini y lo abrimos, modificamos esta linea: path = /tmp/respuestas.txt ![](https://image.prntscr.com/image/3dW5iI5gRZuUVXgKrS94Jw.png) a path = C:\respuestas.txt ![](https://image.prntscr.com/image/GcDm2jFVQm6kjQsaCscDDw.png) y se configuran los campos respectivos de las impresoras.
+2r paso: editamos config.ini.install a config.ini y lo abrimos, modificamos esta linea:![](https://image.prntscr.com/image/3dW5iI5gRZuUVXgKrS94Jw.png) a esta:![](https://image.prntscr.com/image/GcDm2jFVQm6kjQsaCscDDw.png) y se configuran los campos respectivos de las impresoras.
 
 3r paso: se tiene que descargar python en su version 2.7, lo bajamos de aqui: https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi
 
