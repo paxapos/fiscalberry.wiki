@@ -9,11 +9,19 @@
 
 ## Paso nr 4: Se tiene que tener descargado nmap para windows; lo bajamos de aqui y lo instalamos: https://nmap.org/dist/nmap-7.50-setup.exe
 
-## Paso nr 5: Una vez tengamos el python instalado, abrimos en ejecutar la cmd y tecleamos los siguentes comandos uno por uno: 
+## Paso nr 5: Una vez tengamos el python instalado necesitamos instalar las dependencias, abrimos en ejecutar la cmd y tecleamos los siguentes comandos uno por uno: 
+
         pip install pyutf8
         pip install pyserial
         pip install tornado
         pip install python-nmap
         pip install python-escpos
 
-## Paso nr 6: Añadimos un icono de autorranque en esta direccion que teclearemos en "buscar" "%appdata%\Microsoft\Windows\Start Menu\Programs\Startup" y le configuramos el destino al archivo start_windows.bat en donde tengamos nuestra carpeta de fiscalberry.
+## Paso nr 6: Añadimos un icono de autorranque en esta direccion que teclearemos en "buscar" 
+
+"%appdata%\Microsoft\Windows\Start Menu\Programs\Startup" 
+
+y le configuramos el destino al archivo start_windows.bat en donde tengamos nuestra carpeta de fiscalberry.
+
+PD: El archivo start_windows.bat contiene unicamente dos lineas de codigo las cuales son: 
+![](https://image.prntscr.com/image/-WtM1ou2RKqGaZkhqy_SOw.png)
