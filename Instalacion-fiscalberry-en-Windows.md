@@ -1,4 +1,5 @@
-## Paso nr 1: Descargamos fiscalberry en la carpeta que deseemos, lo bajamos de aqui: https://github.com/paxapos/fiscalberry/archive/master.zip
+## Paso nr 1: 
+Descargamos fiscalberry en la carpeta que deseemos, lo bajamos de aqui: https://github.com/paxapos/fiscalberry/archive/master.zip
 
 ## Paso nr 2: Editamos config.ini.install a config.ini y lo abrimos; modificamos esta linea de esta manera:
 ![](https://image.prntscr.com/image/3dW5iI5gRZuUVXgKrS94Jw.png) 
