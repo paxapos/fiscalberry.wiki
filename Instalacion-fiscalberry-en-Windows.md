@@ -1,15 +1,19 @@
 ## Paso nr 1: Descargamos fiscalberry en la carpeta que deseemos, lo bajamos de aqui: https://github.com/paxapos/fiscalberry/archive/master.zip
 
-## Paso nr 2: editamos config.ini.install a config.ini y lo abrimos; modificamos esta linea de esta manera:
+## Paso nr 2: Editamos config.ini.install a config.ini y lo abrimos; modificamos esta linea de esta manera:
 ![](https://image.prntscr.com/image/3dW5iI5gRZuUVXgKrS94Jw.png) 
 ![](https://image.prntscr.com/image/GcDm2jFVQm6kjQsaCscDDw.png) 
 ## finalmente se configuran las impresoras.
 
-3r paso: se tiene que descargar python en su version 2.7, lo bajamos de aqui: https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi
+## Paso nr 3: Se tiene que tener descargado python en su version 2.7, lo bajamos de aqui: https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi
 
-4r paso: se descarga nmap para windows de aqui y se instala: https://nmap.org/dist/nmap-7.50-setup.exe
+## Paso nr 4: Se tiene que tener descargado nmap para windows; lo bajamos de aqui y lo instalamos: https://nmap.org/dist/nmap-7.50-setup.exe
 
-5r paso: se instalan las dependencias: 
-   comandos: pip install pyutf8, pip install pyserial, pip install tornado, install python-nmap, pip install python-escpos
+## Paso nr 5: Una vez tengamos el python instalado, abrimos en ejecutar la cmd y tecleamos los siguentes comandos uno por uno: 
+        pip install pyutf8
+        pip install pyserial
+        pip install tornado
+        pip install python-nmap
+        pip install python-escpos
 
-6r paso: añadimos un icono de autorranque en %appdata%\Microsoft\Windows\Start Menu\Programs\Startup y le configuramos el destino en donde descargamos nuestra carpeta de fiscalberry al archivo start_windows.bat.
+## Paso nr 6: Añadimos un icono de autorranque en esta direccion que teclearemos en "buscar" "%appdata%\Microsoft\Windows\Start Menu\Programs\Startup" y le configuramos el destino al archivo start_windows.bat en donde tengamos nuestra carpeta de fiscalberry.
