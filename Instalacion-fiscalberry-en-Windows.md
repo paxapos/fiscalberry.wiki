@@ -1,4 +1,4 @@
-1r paso: descargamos fiscalberry en el lugar que deseemos, lo bajamos de aqui: https://github.com/paxapos/fiscalberry/archive/master.zip
+## Paso nr 1: descargamos fiscalberry en el lugar que deseemos, lo bajamos de aqui: https://github.com/paxapos/fiscalberry/archive/master.zip
 
 2r paso: editamos config.ini.install a config.ini y lo abrimos, modificamos esta linea:![](https://image.prntscr.com/image/3dW5iI5gRZuUVXgKrS94Jw.png) a esta:![](https://image.prntscr.com/image/GcDm2jFVQm6kjQsaCscDDw.png) y se configuran los campos respectivos de las impresoras.
 
