@@ -17,7 +17,7 @@
         pip install python-nmap
         pip install python-escpos
 
-## Paso nr 6: Añadimos un icono de autorranque en esta direccion que teclearemos en "buscar" 
+## Paso nr 6: Añadimos un icono de autorranque para que fiscalberry se ejecute al inicio de windows como un servicio, en esta direccion que teclearemos en "buscar" 
 
 "%appdata%\Microsoft\Windows\Start Menu\Programs\Startup" 
 
