@@ -33,7 +33,7 @@ Añadimos un icono de autorranque para que fiscalberry se ejecute al inicio de w
 
 "%appdata%\Microsoft\Windows\Start Menu\Programs\Startup" 
 
- y le configuramos el destino al archivo start_windows.bat en donde tengamos nuestra carpeta de fiscalberry.
+y le configuramos el destino al archivo start_windows.bat en donde tengamos nuestra carpeta de fiscalberry.
 
- PD: El archivo start_windows.bat contiene unicamente dos lineas de codigo las cuales son: 
+PD: El archivo start_windows.bat contiene unicamente dos lineas de codigo las cuales son: 
 ![](https://image.prntscr.com/image/-WtM1ou2RKqGaZkhqy_SOw.png)
