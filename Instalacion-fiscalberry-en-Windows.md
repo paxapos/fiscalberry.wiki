@@ -7,7 +7,8 @@ Descargamos fiscalberry en la carpeta que deseemos, lo bajamos de aqui: https://
 Editamos config.ini.install a config.ini y lo abrimos; modificamos esta linea de esta manera:
 ![](https://image.prntscr.com/image/3dW5iI5gRZuUVXgKrS94Jw.png) 
 ![](https://image.prntscr.com/image/GcDm2jFVQm6kjQsaCscDDw.png) 
-## finalmente se configuran las impresoras.
+
+finalmente se configuran las impresoras.
 
 ## Paso nr 3: 
 
