@@ -29,7 +29,7 @@ Actualmente la impresion de comandas esta bastante definida para ser utilizada e
 "printerName":"IMPRESORA_RED"
 
 }`
-
+```
 * 'printTexto' --> Imprime texto libre, que ha de ser pasado mediante el parametro 'texto'
 
 * 'setHeader' --> Setea el encabezado del ticket
