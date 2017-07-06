@@ -9,6 +9,16 @@ Actualmente la impresion de comandas esta bastante definida para ser utilizada e
 * 'printComanda' --> Imprime una Comanda, comando de accion valido solo para Comandos de Receipt, los parametros 
                      aceptados son, comanda, setHeader que por defecto = None y setTrailer que por defecto es = 
                      None.
+`// Ejemplo JSON PrintComanda:
+{
+"printComanda":{
+"comanda":{
+"id":"123", "platos":[{
+"cant":1,"nombre":"blblabla"}]
+}, "setTrailer":[
+"","MOZO: mozo1","MESA: asad",""]},
+"printerName":"IMPRESORA_RED"
+}`
 
 * 'printTexto' --> Imprime texto libre, que ha de ser pasado mediante el parametro 'texto'
 
