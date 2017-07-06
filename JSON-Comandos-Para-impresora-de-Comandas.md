@@ -11,8 +11,9 @@ Actualmente la impresion de comandas esta bastante definida para ser utilizada e
                      None.
 
 `// Ejemplo JSON PrintComanda:
-
+```json
 {
+
 "printComanda":{
 
 "comanda":{
