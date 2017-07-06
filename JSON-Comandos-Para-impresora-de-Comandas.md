@@ -10,7 +10,7 @@ Actualmente la impresion de comandas esta bastante definida para ser utilizada e
                      aceptados son, comanda, setHeader que por defecto = None y setTrailer que por defecto es = 
                      None.
 
-`// Ejemplo JSON PrintComanda:
+Ejemplo JSON PrintComanda:
 ```json
 {
 
@@ -28,7 +28,7 @@ Actualmente la impresion de comandas esta bastante definida para ser utilizada e
 
 "printerName":"IMPRESORA_RED"
 
-}`
+}
 ```
 * 'printTexto' --> Imprime texto libre, que ha de ser pasado mediante el parametro 'texto'
 
