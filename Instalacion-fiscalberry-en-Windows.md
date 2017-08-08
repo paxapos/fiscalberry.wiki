@@ -27,6 +27,7 @@ Una vez tengamos el python instalado necesitamos instalar las dependencias, abri
         pip install tornado
         pip install python-nmap
         pip install python-escpos
+        pip install request
 
 ## Paso nr 6: 
 
