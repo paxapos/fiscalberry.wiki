@@ -76,6 +76,7 @@ Epson:
 * "tickeadoras"
 * "epsonlx300+"
 * "tm-220-af"
+* "tm-t900fa"
 
 Hasar:
 * "615"
