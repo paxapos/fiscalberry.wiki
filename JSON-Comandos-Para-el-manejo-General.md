@@ -47,6 +47,13 @@ Luego de realizar la búsqueda de impresoras, devuelve lo mismo que getAvaliable
 {findAvaliablePrinters: ''}
 ```
 
+## getPrinterInfo
+Devuelve todos los parámetros de la sección de la impresora en el config.ini
+```js
+// Ej:
+{getPrinterInfo: "IMPRESORA_RED"}
+```
+
 ### JSON Accion: **configure**
 
 Al enviar este JSON se puede configurar el servidor de impresión directamente desde el cliente.
