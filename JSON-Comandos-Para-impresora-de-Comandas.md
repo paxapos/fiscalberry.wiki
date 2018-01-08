@@ -37,3 +37,32 @@ Ejemplo JSON PrintComanda:
 
 * 'setTrailer' --> Setea el pie de pagina
                    Se le debe pasar una Lista con los renglones a colocar donde cada item es un renglon []
+
+* 'printPedido' --> Imprime un pedido de compras de mercadería.
+Ejemplo JSON para printPedido:
+```
+{
+	"printPedido": {
+                "encabezado": {
+                                "nombre_proveedor": "El Verdulero X"
+                                "pedido_recepcionado": 0 //en caso de ir en 1, imprimirá un párrafo avisando de que dicho pedido ya ha sido recepcionado.
+                },
+		"items": [{
+				"ds": "naranja",
+				"qty": 5,
+				"unidad_de_medida": "Kilo",
+				"importe": 74.29,
+				"observacion": "esta es la primer fila"
+			},
+			{
+				"ds": "manzana",
+				"qty": 2,
+				"unidad_de_medida": "Cajones",
+				"importe": 125.15,
+				"observacion": "esta es la segunda fila"
+			}
+		]
+	},
+	"printerName": "IMPRESORA_RED"
+}
+```
