@@ -270,13 +270,64 @@ tipo: list
 Setea el encabezado del ticket
 Se le debe pasar una Lista con los renglones a colocar donde cada item es un renglon []
 
+```json
+{
+    "setHeader": [
+        "Linea 1",
+        "Linea 22 22",
+        "Linea 3 3 3 3 3"
+    ]
+}
+
+```
+
+
 ## 'setTrailer' -->
 Setea el pie de pagina
 Se le debe pasar una Lista con los renglones a colocar donde cada item es un renglon []
 
+```javascript
+{
+    "setTrailer": [
+        "Linea 1",
+        "Linea 22 22",
+        "Linea 3 3 3 3 3"
+    ]
+}
+
+// cada item de la lista es una linea a modificar, por ejemplo
+{
+    "setTrailer": [
+        "", 				// dejara la linea 1 vacia
+        "Linea 22 modif",   // modificara la linea 2		
+    ]
+}
+
+```
+
+
 ## 'openDrawer' --> Abre caja registradora, no parametros
 
 ## 'getlastNumber' --> Devuelve el último número de comprobante
+
+```javascript
+// EJ: ultimo numero de tiquet
+{
+    "getLastNumber": "T"
+}
+
+// EJ: ultimo comprobante Factura A
+{
+    "getLastNumber": "FA"
+}
+
+
+// EJ: ultimo comprobante Nota de Credito A
+{
+    "getLastNumber": "NCA"
+}
+
+```
 
 ## 'cancelDocument' --> Se cancela documento en curso, no parametros
 
