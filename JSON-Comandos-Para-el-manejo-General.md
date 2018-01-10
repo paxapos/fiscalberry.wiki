@@ -137,6 +137,18 @@ Por defecto se utiliza el mismo driver que la impresora, pero en algunas casos (
 		}
 ```
 
+
+## JSON Accion: **openDrawer**
+
+Abre la gaveta de dinero. No es necesario pasar parámetros extra.
+
+```javascript
+// EJ:
+{
+    "openDrawer": true
+}
+```
+
 ## serviceStatus
 Devuelve el estado actual del servicio de fiscalberry en un JSON, no se requieren de 
                       parametros extra.
