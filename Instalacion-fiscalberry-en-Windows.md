@@ -4,11 +4,9 @@ Descargamos fiscalberry en la carpeta que deseemos, lo bajamos de aqui: https://
 
 ## Paso nr 2: 
 
-Editamos config.ini.install a config.ini y lo abrimos; modificamos esta linea de esta manera:
-![](https://image.prntscr.com/image/3dW5iI5gRZuUVXgKrS94Jw.png) 
-![](https://image.prntscr.com/image/GcDm2jFVQm6kjQsaCscDDw.png) 
+Editamos config.ini.install a config.ini y lo abrimos; modificamos el path que viene por defecto para la IMPRESORA_FISCAL:
+path = /tmp/respuestas.txt -> path = respuestas.txt
 
-finalmente se configuran las impresoras.
 
 ## Paso nr 3: 
 
@@ -29,7 +27,15 @@ Una vez tengamos el python instalado necesitamos instalar las dependencias, abri
         pip install python-escpos
         pip install request
 
-## Paso nr 6: 
+## Paso nr 6:
+
+Abrir archivo logging.ini que esta dentro de la carpeta de fiscalberry.
+En las secciones `[handler_fileHandler]` y `[handler_rotatingFileHandler]` en el parametro args cambiarlo de la siguiente manera:
+args=('/tmp/fiscalberry.log','a') -> args=('fiscalberry.txt','a')
+
+args=('/tmp/rotatingfile.log',) -> args=('rotatingfile.log', 'a')
+
+## Paso nr 7: 
 
 Añadimos un icono de autorranque para que fiscalberry se ejecute al inicio de windows como un servicio, en esta direccion que teclearemos en "buscar" 
 
