@@ -26,6 +26,7 @@ Una vez tengamos el python instalado necesitamos instalar las dependencias, abri
         pip install python-nmap
         pip install python-escpos
         pip install requests
+        pip install PyJWT
 
 ## Paso nr 6:
 
