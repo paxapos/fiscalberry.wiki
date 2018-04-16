@@ -150,13 +150,12 @@ tipo: dict
 Sirve para poner descuento o recargo general a todo el ticket
 
 ```javascript
-{
+{addAdditional: {
   descripcion: "Descuento",
   amount: 200,
   iva: 21,
   negative: True
-}
-
+}}
 
 {
   descripcion: "Recargo por algo",
