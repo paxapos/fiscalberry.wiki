@@ -145,7 +145,27 @@ tipo: Json
 	        "SIN_CALIFICADOR"
 
 
+#### addAdditional (opcional)
+tipo: dict
+Sirve para poner descuento o recargo general a todo el ticket
 
+```javascript
+{
+  descripcion: "Descuento",
+  amount: 200,
+  iva: 21,
+  negative: True
+}
+
+
+{
+  descripcion: "Recargo por algo",
+  amount: 200,
+  iva: 21,
+  negative: False
+}
+
+```
 
 #### Ítems (Obligatorio)
 tipo: list
