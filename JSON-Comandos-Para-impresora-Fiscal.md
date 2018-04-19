@@ -151,14 +151,14 @@ Sirve para poner descuento o recargo general a todo el ticket
 
 ```javascript
 {addAdditional: {
-  descripcion: "Descuento",
+  description: "Descuento",
   amount: 200,
   iva: 21,
   negative: True
 }}
 
 {
-  descripcion: "Recargo por algo",
+  description: "Recargo por algo",
   amount: 200,
   iva: 21,
   negative: False
