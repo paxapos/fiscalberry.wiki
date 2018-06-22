@@ -9,6 +9,19 @@ path = /dev/ttyUSB0
 driver = Hasar
 ```
 
+**Valores posibles para marca y modelo**: Los valores posibles los se encuentran en los archivos de comandos **/Comandos/EpsonComandos.py** y **/Comandos/HasarComandos.py**. En ese directorio están todos los soportados. Actualmente los valores posibles de esos dos parámetros son
+
+```ini
+marca = Hasar  
+modelo = ["615", "715v1", "715v2", "320"]
+```
+
+
+```ini
+marca = Epson
+modelo = ["tickeadoras", "epsonlx300+", "tm-220-af", "tm-t900fa"]
+```
+
 Ademas se le podrá pasar parametros determinados por el constructor del Driver (__init__)
 Por ejemplo, si se usa el driver FileDriver, hay que agregar, como configuracion de esa impresora un "path", tal como es requerido en el __init__ de la clase FileDriver.
 
@@ -18,7 +31,6 @@ marca = EscP
 driver = File  
 path = /tmp/archivo_salida.txt
 ```
-
 
 Mientras que para usar el driver ReceiptDirectJetDriver hay que pasarle el host obligatoriamente, y, opcionalmente port, timeout y codepage.
 
