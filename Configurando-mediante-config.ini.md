@@ -1,6 +1,37 @@
 **config.ini**: Es el archivo de configuracion, básicamente tiene el dato donde se le deberá indicar el nombre de la impresora como nombre de sección, y luego definir que Comando y Driver se va a utilizar.
 El nombre de la impresora va a ser el nombre que busque el servidor cuando reciba el JSON desde el cliente.
 
+El comando define la Marca y Modelo. Mientras que el driver define la salida. Cada Marca y Modelo tiene un Driver por defecto (selecconar el driver en la configuracion es opcional, pero recomendado). 
+El driver sirve ser modificado para el testing o desarrollo, usando los Drivers: Dummy, File o Txt.
+
+## Comandos disponibles (seccion marca en el archivo de configuracion)
+* Bematech
+* Epson
+* EscP
+* Hasar2Gen
+* Hasar
+
+es decir que estas son las opciones para la variable **marca**. El **modelo** es opcional, y cada comando tiene un listado de modelos disponibles.
+```python
+# .......
+AVAILABLE_MODELS = []
+```
+
+## Drivers disponibles 
+* Dummy (para debugg)
+* Txt (para debugg)
+* File (para debugg)
+* ReceiptFile (para comanderas o para enviar -en linux- a algun dev como file)
+* Epson (para fiscales marca Epson)
+* Hasar (para fiscales marca Hasar)
+* Json (envia un JSON a un host determinado, se usa en la Hasar 2 gen)
+* ReceiptDirectJet (para comanderas wthernet)
+* ReceiptSerial (para comanderas serial)
+* ReceiptUSB (para comanderas USB)
+
+en el caso de las ultimas, se usa el modulo python-escpos el cual [recomendamos leer](https://python-escpos.readthedocs.io) para conectar las comanderas 
+
+Ejemplos de configuracion:
 ```ini
 [impresora_fiscal]  
 marca = Hasar  
@@ -9,13 +40,11 @@ path = /dev/ttyUSB0
 driver = Hasar
 ```
 
-**Valores posibles para marca y modelo**: Los valores posibles los se encuentran en los archivos de comandos **/Comandos/EpsonComandos.py** y **/Comandos/HasarComandos.py**. En ese directorio están todos los soportados. Actualmente los valores posibles de esos dos parámetros son
 
 ```ini
 marca = Hasar  
 modelo = ["615", "715v1", "715v2", "320"]
 ```
-
 
 ```ini
 marca = Epson
