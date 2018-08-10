@@ -4,7 +4,7 @@ El nombre de la impresora va a ser el nombre que busque el servidor cuando recib
 El comando define la Marca y Modelo. Mientras que el driver define la salida. Cada Marca y Modelo tiene un Driver por defecto (selecconar el driver en la configuracion es opcional, pero recomendado). 
 El driver sirve ser modificado para el testing o desarrollo, usando los Drivers: Dummy, File o Txt.
 
-## Comandos disponibles (seccion marca en el archivo de configuracion)
+## Comandos disponibles
 * Bematech
 * Epson
 * EscP
