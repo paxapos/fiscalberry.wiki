@@ -17,6 +17,9 @@ Impresoras que se conectan mediante: USB, Serial y ethernet están funcionando.
 # ¿Hacia donde vamos?
 Nuestra intención es generar un servidor de comunicación IoT. ¿A que nos referimos con esto?, hoy en día tenemos un servidor de impresión, pero queremos que el destino final (el HW) no sea solo una impresora. Sino que pueda ser un sensor, un lector de código de barras, lo que sea.... 
 
+## NEW FEATURE QR de Mercado Pago
+Ahora se le puede pasar el QR y lo imprime asi
+![ticket example](https://user-images.githubusercontent.com/222193/45922583-7913f600-bea6-11e8-8a6b-bbf57fb3cd34.jpeg)
 
 # Sobre el Repo en Github
 En el branch "master" siempre se subirán versiones que consideramos estables. Pero que tienen un testeo mínimo. 
