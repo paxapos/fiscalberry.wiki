@@ -38,11 +38,20 @@ Ejemplo JSON PrintComanda:
 * 'setTrailer' --> Setea el pie de pagina
                    Se le debe pasar una Lista con los renglones a colocar donde cada item es un renglon []
 
+* 'qr-mercadolibre' --> Es el string del código QR  que te da Mercado Pago para el comercio
+
+* 'qr' --> Imprime lo que sea, en formato QR.
+
+* 'barcode' --> Imprime en formato EAN-13. Asegurar pasar un numero válido.
+
 * 'printPedido' --> Imprime un pedido de compras de mercadería.
 Ejemplo JSON para printPedido:
 ```
 {
 	"printPedido": {
+                "qr-mercadolibre": "STRING-QR-ML",
+                "qr": "STRING QR GENERICO",
+                "barcode": "7790000000000",
                 "encabezado": {
                                 "nombre_proveedor": "El Verdulero X"
                                 "pedido_recepcionado": 0 //en caso de ir en 1, imprimirá un párrafo avisando de que dicho pedido ya ha sido recepcionado.
