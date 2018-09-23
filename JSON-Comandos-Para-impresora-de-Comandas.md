@@ -9,8 +9,34 @@ Actualmente la impresion de comandas esta bastante definida para ser utilizada e
 * 'printComanda' --> Imprime una Comanda, comando de accion valido solo para Comandos de Receipt, los parametros 
                      aceptados son, comanda, setHeader que por defecto = None y setTrailer que por defecto es = 
                      None.
+* 'printPedido' --> Imprime un pedido de compras de mercadería.
 
-Ejemplo JSON PrintComanda:
+* 'printTexto' --> Imprime texto libre, que ha de ser pasado mediante el parametro 'texto'
+
+
+## Ejemplo de Print Remito:
+```json
+{
+	"printRemito": {
+		"qr": "UN_QR_CODE",
+		"barcode": "7790000000000", 
+		"qr-mercadopago": "XXXXXXcom.mercadolibre0139https://mpago.la/s/qr/XXXX/CLIENT_CODE",
+		"encabezado": {
+			"tipo_cbte": "T"
+		},
+		"items": [{
+			"alic_iva": "21",
+			"qty": 1,
+			"ds": "Agua Gasificada",
+			"importe": 55
+		}],
+		"setTrailer": [" ", "Mozo: Carlos", "Mesa: 1", " "]
+	},
+	"printerName": "comandera"
+}
+```
+
+## Ejemplo JSON PrintComanda:
 ```json
 {
 
@@ -30,22 +56,8 @@ Ejemplo JSON PrintComanda:
 
 }
 ```
-* 'printTexto' --> Imprime texto libre, que ha de ser pasado mediante el parametro 'texto'
 
-* 'setHeader' --> Setea el encabezado del ticket
-                  Se le debe pasar una Lista con los renglones a colocar donde cada item es un renglon []
-
-* 'setTrailer' --> Setea el pie de pagina
-                   Se le debe pasar una Lista con los renglones a colocar donde cada item es un renglon []
-
-* 'qr-mercadolibre' --> Es el string del código QR  que te da Mercado Pago para el comercio
-
-* 'qr' --> Imprime lo que sea, en formato QR.
-
-* 'barcode' --> Imprime en formato EAN-13. Asegurar pasar un numero válido.
-
-* 'printPedido' --> Imprime un pedido de compras de mercadería.
-Ejemplo JSON para printPedido:
+## Ejemplo JSON para printPedido:
 ```
 {
 	"printPedido": {
@@ -75,3 +87,26 @@ Ejemplo JSON para printPedido:
 	"printerName": "IMPRESORA_RED"
 }
 ```
+
+## Ejemplo JSON PrintComanda:
+```json
+{
+"printTexto":{
+"texto": "aca puede ir una cadena de texto enorme.\nSaltos de página son permitidos."
+}
+```
+
+
+* 'setHeader' --> Setea el encabezado del ticket
+                  Se le debe pasar una Lista con los renglones a colocar donde cada item es un renglon []
+
+* 'setTrailer' --> Setea el pie de pagina
+                   Se le debe pasar una Lista con los renglones a colocar donde cada item es un renglon []
+
+Las siguientes son opciones válidas únicamente en PrintRemito
+
+* 'qr-mercadolibre' --> Es el string del código QR  que te da Mercado Pago para el comercio
+
+* 'qr' --> Imprime lo que sea, en formato QR.
+
+* 'barcode' --> Imprime en formato EAN-13. Asegurar pasar un numero válido.
