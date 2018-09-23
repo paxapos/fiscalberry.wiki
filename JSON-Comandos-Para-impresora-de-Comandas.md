@@ -61,9 +61,6 @@ Actualmente la impresion de comandas esta bastante definida para ser utilizada e
 ```
 {
 	"printPedido": {
-                "qr-mercadolibre": "STRING-QR-ML",
-                "qr": "STRING QR GENERICO",
-                "barcode": "7790000000000",
                 "encabezado": {
                                 "nombre_proveedor": "El Verdulero X"
                                 "pedido_recepcionado": 0 //en caso de ir en 1, imprimirá un párrafo avisando de que dicho pedido ya ha sido recepcionado.
