@@ -88,8 +88,9 @@ Actualmente la impresion de comandas esta bastante definida para ser utilizada e
 ## Ejemplo JSON PrintComanda:
 ```json
 {
-"printTexto":{
-"texto": "aca puede ir una cadena de texto enorme.\nSaltos de página son permitidos."
+    "printTexto":{
+        "texto": "aca puede ir una cadena de texto enorme.\nSaltos de página son permitidos."
+    }
 }
 ```
 
