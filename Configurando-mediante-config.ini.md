@@ -111,3 +111,17 @@ host = 192.168.1.250
 
 ## Driver _Dummy_
 Es un driver que sirve para testing, cuando no tengo la impresora, puedo usarl el Dummy para no obtener salida alguna.
+
+## Driver _USB_
+Sirve para las impresoras conectadas por puerto USB. Para hacer uso de este driver es necesario obtener los siguientes datos: id_vendor, id_product, interface, in_ep y out_ep. En el siguiente enlace encontrarás los pasos a seguir para obtener esos datos: https://pythonhosted.org/python-printer-escpos/manual/connections/usb.html#getting-vendor-id-and-product-id
+
+Luego, la impresora se configurara de la siguiente manera:
+```ini
+[IMPRESORA_USB]
+marca = EscP
+driver = ReceiptUSB
+usb_vendor = 0x1c8a
+usb_product = 0x3a0e
+in_ep = 0x81
+out_ep = 0x02
+```
