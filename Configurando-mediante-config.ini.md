@@ -48,7 +48,7 @@ modelo = ["615", "715v1", "715v2", "320"]
 
 ```ini
 marca = Epson
-modelo = ["tickeadoras", "epsonlx300+", "tm-220-af", "tm-t900fa"]
+modelo = ["tickeadoras", "epsonlx300+", "tm-2000-af", "tm-220-af", "tm-t900fa", "sm-srp-270"]
 ```
 
 Ademas se le podrá pasar parametros determinados por el constructor del Driver (__init__)
