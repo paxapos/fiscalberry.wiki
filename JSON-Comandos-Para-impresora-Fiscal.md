@@ -103,7 +103,7 @@ tipo: Json
 			    }
 }
                 
-```
+```json
 
 
 ##### Variables Estáticas Para Encabezado
@@ -190,7 +190,25 @@ tipo: list
 ```
 __Todos los campos del ítem son obligatorios__
 
+#### Percepciones (Opcional)
+tipo: list
 
+```javascript
+{
+ "percepciones": [
+    {
+        "importe": 0.01, // * Obligatorio
+        "ds": "Tasa de seguridad e higiene" // * Obligatorio
+    },
+    {
+        "importe": 0.22,
+        "ds": "Descripcion Tasa"
+    }
+]
+}               
+                
+```
+__Todos los campos de la percepción son obligatorios__
 
 #### Pagos (Opcional)
 tipo: list
