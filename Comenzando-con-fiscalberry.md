@@ -44,7 +44,7 @@ fbrry.promise.fail(function(){
 });
 ```
 	
-3) Enviar un comando para imprimir a la fiscal, es tan simple como esto:
+4) Enviar un comando para imprimir a la fiscal, es tan simple como esto:
 ```js
 // genero el JSON
 var cierreX = {
@@ -56,7 +56,7 @@ fbrry.send( cierreX );
 
 ```
 
-3) Escuchar la respuesta del servidor y leer los datos enviados por la impresora fiscal
+5) Escuchar la respuesta del servidor y leer los datos enviados por la impresora fiscal
 ```js
 // las respuestas vienen siempre con la forma "fb:rta:[nombre del comando enviado]"
 // en este caso se quedara escuchando a todos los eventos "dailyClose" (fb:rta:dailyClose)
