@@ -24,7 +24,8 @@ Actualmente la impresion de comandas esta bastante definida para ser utilizada e
 		"barcode": "7790000000000", 
 		"qr-mercadopago": "XXXXXXcom.mercadolibre0139https://mpago.la/s/qr/XXXX/CLIENT_CODE",
 		"encabezado": {
-			"tipo_cbte": "T"
+			"tipo_cbte": "T",
+                        "imprimir_fecha_remito": "" # Si no se manda la key, no imprime fecha
 		},
 		"items": [{
 			"alic_iva": "21",
