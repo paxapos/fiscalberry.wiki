@@ -108,3 +108,28 @@ Las siguientes son opciones válidas únicamente en PrintRemito
 * 'qr' --> Imprime lo que sea, en formato QR.
 
 * 'barcode' --> Imprime en formato EAN-13. Asegurar pasar un numero válido.
+
+
+## Ejemplo JSON printFacturaElectronica:
+```json
+{
+    "printTexto":{
+        "texto": "aca puede ir una cadena de texto enorme.\nSaltos de página son permitidos."
+    }
+}
+```
+
+
+* 'setHeader' --> Setea el encabezado del ticket
+                  Se le debe pasar una Lista con los renglones a colocar donde cada item es un renglon []
+
+* 'setTrailer' --> Setea el pie de pagina
+                   Se le debe pasar una Lista con los renglones a colocar donde cada item es un renglon []
+
+Las siguientes son opciones válidas únicamente en PrintRemito
+
+* 'qr-mercadolibre' --> Es el string del código QR  que te da Mercado Pago para el comercio
+
+* 'qr' --> Imprime lo que sea, en formato QR.
+
+* 'barcode' --> Imprime en formato EAN-13. Asegurar pasar un numero válido.
