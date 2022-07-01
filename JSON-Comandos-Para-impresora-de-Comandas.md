@@ -13,6 +13,8 @@ Actualmente la impresion de comandas esta bastante definida para ser utilizada e
 
 * 'printTexto' --> Imprime texto libre, que ha de ser pasado mediante el parametro 'texto'
 
+* 'printFacturaElectronica' --> Imprime un documento fiscal homologado por AFIP (facturas A/B/C etc, notas de credito/débito)
+
 
 ## Ejemplo de Print Remito:
 ```json
@@ -101,7 +103,11 @@ Actualmente la impresion de comandas esta bastante definida para ser utilizada e
             "tipo_comprobante_codigo": "006",
             "numero_comprobante": "0005-00056017",
             "fecha_comprobante": "08/10/2021",
-            "domicilio_cliente": "",
+            "nombre_cliente": "Cliente de Fantasia",
+            "nombre_tipo_documento": "DNI",
+            "documento_cliente": "90999888",
+            "tipo_responsable_cliente": "Consumidor Final",
+            "domicilio_cliente": "Av. 9 de Julio 1816",
             "cae": "1234567890",
             "cae_vto": "18/10/2021",
             "fecha_facturacion": "08/10/2021",
@@ -144,6 +150,8 @@ Actualmente la impresion de comandas esta bastante definida para ser utilizada e
 }
 ```
 
+
+### Extras
 
 * 'setHeader' --> Setea el encabezado del ticket
                   Se le debe pasar una Lista con los renglones a colocar donde cada item es un renglon []
