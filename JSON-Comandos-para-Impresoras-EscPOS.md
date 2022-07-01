@@ -16,7 +16,7 @@ Actualmente la impresion de comandas esta bastante definida para ser utilizada e
 * 'printFacturaElectronica' --> Imprime un documento fiscal homologado por AFIP (facturas A/B/C etc, notas de credito/débito)
 
 
-## Ejemplo de Print Remito:
+## Ejemplo de printRemito:
 ```json
 {
 	"printRemito": {
@@ -38,7 +38,7 @@ Actualmente la impresion de comandas esta bastante definida para ser utilizada e
 }
 ```
 
-## Ejemplo JSON PrintComanda:
+## Ejemplo JSON printComanda:
 ```json
 {
 
