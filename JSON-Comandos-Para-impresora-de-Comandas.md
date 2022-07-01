@@ -88,8 +88,58 @@ Actualmente la impresion de comandas esta bastante definida para ser utilizada e
 ## Ejemplo JSON printFacturaElectronica:
 ```json
 {
-    "printTexto":{
-        "texto": "aca puede ir una cadena de texto enorme.\nSaltos de página son permitidos."
+    "printFacturaElectronica": {
+        "encabezado": {
+            "nombre_comercio": "Nombre de Fantasía",
+            "razon_social": "Empresa SRL",
+            "cuit_empresa": "30998887771",
+            "ingresos_brutos": false,
+            "domicilio_comercial": "Avenida Siempreviva 742",
+            "tipo_responsable": "IVA Responsable Inscripto",
+            "inicio_actividades": "01/12/2020",
+            "tipo_comprobante": "Factura B",
+            "tipo_comprobante_codigo": "006",
+            "numero_comprobante": "0005-00056017",
+            "fecha_comprobante": "08/10/2021",
+            "domicilio_cliente": "",
+            "cae": "1234567890",
+            "cae_vto": "18/10/2021",
+            "fecha_facturacion": "08/10/2021",
+            "importe_total": "121",
+            "importe_neto": "100",
+            "importe_iva": "21",
+            "moneda": "PES",
+            "ctz": 1,
+            "tipoDocRec": 99,
+            "tipoCodAut": "E"
+        },
+        "items": [
+            {
+                "ds": "ARROZ C/ CALAMARES",
+                "qty": "1",
+                "importe": 950,
+                "alic_iva": "21.00"
+            },
+            {
+                "ds": "Cubiertos",
+                "qty": "2",
+                "importe": "100",
+                "alic_iva": "21.00"
+            }
+        ],
+        "addAdditional": {
+            "description": "20%",
+            "descuento_porcentaje": "20.0000",
+            "amount": 230,
+            "iva": "21.00",
+            "negative": true
+        },
+        "setTrailer": [
+            " ",
+            "Mozo: Mozo Omar",
+            "Mesa: Mesa",
+            " "
+        ]
     }
 }
 ```
