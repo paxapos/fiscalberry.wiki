@@ -42,21 +42,35 @@ Actualmente la impresion de comandas esta bastante definida para ser utilizada e
 ## Ejemplo JSON printComanda:
 ```json
 {
-
-"printComanda":{
-
-"comanda":{
-
-"id":"123", "platos":[{
-
-"cant":1,"nombre":"blblabla"}]
-
-}, "setTrailer":[
-
-"","MOZO: mozo1","MESA: asad",""]},
-
-"printerName":"IMPRESORA_RED"
-
+    "printComanda": {
+        "comanda": {
+            "id": "390",
+            "created": "2022-06-30 22:31:08",
+            "entradas": [
+                {
+                    "nombre": "Porcion Bife de Chorizo",
+                    "cant": 1
+                }
+            ],
+            "platos": [
+                {
+                    "nombre": "Hamburguesa",
+                    "cant": 1
+                },
+                {
+                    "nombre": "TABLA BIFE DE CHORIZO",
+                    "cant": 1
+                }
+            ]
+        },
+        "setTrailer": [
+            "",
+            "Mozo: Mozo Omar",
+            "Mesa: Ejemplo",
+            ""
+        ]
+    },
+    "printerName": "barra"
 }
 ```
 
